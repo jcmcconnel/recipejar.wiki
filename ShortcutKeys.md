@@ -37,7 +37,7 @@ The Ingredient List in the Editor has some of it's own keyboard shortcuts.
 These are important, because they are the only method of accessing these functions.
 | *Key* | *Function* |
 |-------|------------|
-|SHIFT-UP||Move the selected row up||
-|SHIFT-DOWN||Move the selected row down||
-|SHIFT-DELETE||Clears the row||
-|ALT-SHIFT-DELETE||Clears the entire table||
+|SHIFT-UP|Move the selected row up|
+|SHIFT-DOWN|Move the selected row down|
+|SHIFT-DELETE|Clears the row|
+|ALT-SHIFT-DELETE|Clears the entire table|
